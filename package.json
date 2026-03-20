@@ -11,6 +11,10 @@
     "presentation"
   ],
   "author": "Jonatan Vahlberg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jonatan-Vahlberg/slideskit-code"
+  },
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
