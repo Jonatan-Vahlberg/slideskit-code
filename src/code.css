@@ -1,0 +1,42 @@
+/* SlidesKit Code block — Shiki outputs inline styles, we add layout and overflow */
+.slideskit-content-code {
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 auto; /* Content height for small blocks, cap for large */
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  text-align: left;
+  overflow: hidden;
+}
+
+.slideskit-content-code-inner {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  overflow: auto;
+  overflow-x: auto;
+  border-radius: var(--slideskit-radius, 0.5rem);
+  border: 1px solid color-mix(in srgb, var(--slideskit-text, #e4e4e7) 15%, transparent);
+}
+
+.slideskit-content-code-inner pre {
+  margin: 0;
+  padding: var(--slideskit-space-md, 1.5rem);
+  font-size: clamp(0.75rem, 1.5vw + 0.5rem, 0.9rem);
+  line-height: 1.5;
+  text-align: left;
+}
+
+.slideskit-content-code-inner code {
+  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+}
+
+.slideskit-content-code-error {
+  color: color-mix(in srgb, var(--slideskit-text, #e4e4e7) 60%, transparent);
+  font-size: 0.9em;
+}
